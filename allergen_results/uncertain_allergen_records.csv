@@ -1,0 +1,151 @@
+Unnamed: 0,ingredient,allergens
+35,"bagel (enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate {vitamin b1}, riboflavin {vitamin b2}, folic acid], water, whole wheat flour, contains less than 2% of the following: sugar, wheat gluten, yeast, salt, soybean oil, modified wheat starch, soy protein isolate, vinegar [preservative])","['wheat', 'soybeans', '**gluten']"
+313,"chicken breast with rib meat (chicken breast meat with rib meat, water, sodium lactate, seasoning [salt, sugar, artificial chicken flavor {with hydrolyzed corn protein, autolyzed yeast extract, thiamine hydrochloride, disodium inosinate, disodium guanylate}, dextrose, natural flavoring], modified potato starch, dextrose, potassium lactate, sodium phosphates, sodium diacetate)",['**dairy']
+320,"grain and seed blend (sunflower seeds, barley flakes, coarse corn meal, millet seed, quick oat flakes, medium rye meal, triticale flakes, wheat bran, wheat flakes, whole wheat flour, buckwheat flour, flax seed, brown rice flour)",['**gluten']
+489,"ghirardelli chocolate chips (60% cocoa, semi-sweet) dried cherries",['**dairy']
+602,non-dairy lactic acid,['**dairy']
+636,vanilla flavored coconut milk yogurt alternative,['**dairy']
+802,fresh whitefish,['**fish']
+803,"seasoning (salt, buttermilk, natural flavors, coconut oil, maltodextrin, garlic powder, yeast extract, sour cream [cream, nonfat milk, cultures], dextrose, onion powder, tomato powder, cream, citric acid, cultured nonfat milk, spices [including celery seed], paprika, sugar, lactic acid, malic acid, vinegar, nonfat milk, sodium caseinate)","['dairy', '**gluten']"
+951,sea clams and sea clam juice,"['**fish', '**shellfish']"
+977,"carrot and tomato; pasta (wheat, egg); tuna (18%)","['wheat', 'eggs', '**fish']"
+1049,"organic worcestershire sauce (water, organic vinegar, organic gluten free tamari [water, organic soybeans salt], organic sugar, salt, organic garlic powder, organic onion powder, organic spices)","['soybeans', '**gluten']"
+1140,flavor (includes enzyme modified butter fat),['**dairy']
+1169,"chicken and beef (pork, mechanically separated chicken, beef, salt, contains 2% or less of: spices, dextrose, lactic acid starter culture, oleoresin of paprika, sodium ascorbate, natural smoke flavor, flavoring, sodium nitrite, bha, bht, citric acid)",['**dairy']
+1180,"artificial flavor), nonfat dry milk, cocoa (processed with alkali), candy cane pieces (sugar","['**dairy', 'soybeans']"
+1182,made from fancy durum flour and pasteurized eggs,"['**dairy', 'eggs', 'gluten', 'wheat']"
+1186,heavy cream 40%,['**dairy']
+1194,"chicken enchilada (yellow corn tortilla [water, yellow corn flour with a trace of lime, guar gum, xanthan gum], cooked seasoned chicken [chicken dark meat, water, potato starch, salt, natural flavors, spice, lime oil], organic tomatillos, sour cream [cultured milk, cream], corn starch, sea salt)","['**dairy', 'gluten', 'wheat']"
+1195,"yogurt powder (nonfat dry milk, citric acid, lactic acid, natural flavors, cultures)",['**dairy']
+1628,"garlic flavored butter sauce (sunflower oil, butter, palm oil, dehydrated onion, powdered cream, white wine [contains sulfites], dried red pepper, natural garlic flavor, dried parsley, mixed tocopherols [antioxidant])","['dairy', '**sulphites']"
+1799,"margarine (soybean oil, palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate, artificial flavor, vitamin a palmitate and beta carotene (color)], raspberry filling (sugar, raspberry puree, dehydrated apple, corn syrup, high fructose corn syrup, water, pectin, citric acid, potassium sorbate (used as preservative), fd&c red #40 and blue #1, sulphur dioxide and sodium sulfite), sprinkles and nonpareils (sugar, corn starch, palm oil, palm kernel oil, dextrin, soy lecithin, confectioner's glaze, carnauba wax, fd&c yellow #5 lake, red #40 lake, yellow #6 lake, red #3 and blue #1 lake. chocolate fudge (sugar, palm oil, soybean oil, cocoa (processed with alkali), soy lecithin (an emulsifier) and vanilla),natural and artificial flavors, salt and whey [from milk]","['soybeans', 'dairy', '**sulphur dioxide']"
+1907,"corn syrup), natural flavor, salt, guar gum, locust bean gum, lactase enzyme",['**lactose']
+1930,100% hand picked swimming crab (portunus haanii) sodium acid pyrophosphate added to retain color,['**fish']
+2268,"semisweet chocolate chips (unsweetened chocolate, sugar, cocoa butter, vanilla)","['**gluten', '**wheat']"
+2271,"grain blend (soft white wheat, oat flour, potato flakes)","['**gluten', '**wheat']"
+2276,"enriched bleached and unbleached flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid)","['**gluten', '**wheat']"
+2279,"enriched durum wheat semolina (enriched with niacin, ferrous sulfate, thiamin mononitrate, riboflavin, folic acid)","['**gluten', '**wheat']"
+2293,"high gluten flour(wheat flour, malted barley flour, niacin, iron, thiamin, mononitrate, riboflavin, folic acid)","['**gluten', '**wheat']"
+2558,"pepperoncini peppers (peppers, water, vinegar, salt, citric acid, acetic acid, benzoate of soda, sodium metabisulfite {as a preservative}, fd&c yellow #5)",['**sulphites']
+2660,"chocolate chips (unsweetened chocolate, sugar, cocoa butter, vanilla extract)",['**dairy']
+2691,modified wheat starch and yellow 6,['**gluten']
+2813,"whole grains (gluten free oats, brown rice, millet, gluten free oat flour, amaranth, buckwheat, quinoa)",['**gluten']
+2824,durum whole wheat semolina,['**gluten']
+2927,may contain sesame seed and/or poppy seeds,['**sesame']
+3368,"crab extract (natural flavoring, glucose syrup, water, salt, monosodium glutamate, ribonucleotides, potassium sorbate, xanthan gum)",['**fish']
+3657,"sausage gravy (water, pork sausage [pork, seasoning (salt, spices, monosodium glutamate)] gravy mix [palm oil, modified food starch, enriched bleached flour (wheat flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), maltodextrin, corn syrup solids, salt, yeast extract, monosodium glutamate, contains less than 2%: sodium caseinate, tomato powder, pepper, color added, monoglycerides, dextrose, turmeric, paprika, natural flavors], cultured dextrose)","['wheat', 'gluten', '**dairy']"
+3688,"seasoning blend (sea salt, corn starch, cane sugar, organic whey, maltodextrin, onion, yeast extract, garlic, spices [thyme, celery seed, white pepper], turmeric, parsley)","['celery', '**dairy']"
+3798,artificial flavor (vanilla powder) and soy lecithin (an emulsifier),"['soybeans', '**dairy']"
+3905,"tomato crisp (rice flour, pea and/or potato starch, corn flour, pea and/or potato fiber, dried tomatoes, sugar, salt, dried red beets, dried carrots, paprika, turmeric) sunflower oil",['**soybeans']
+3911,"blend of vegetable oil (canola, corn)",['**soybeans']
+3925,"sauce (water, spice [creamer {sunflower oil, corn syrup solids, sodium casienate, mono- and diglycerides, dipotassium phosphate, 2% or less of tricalcium phosphate, soy lecithin, tocopherols added to protect flavor}, maltodextrin, modified food starch, salt, sugar, cultured buttermilk, onion powder, garlic powder, less than 2% of spices, citric acid, lactic acid, xanthan gum, natural & artificial flavor], tomato paste, hot sauce [aged red cayenne peppers, distilled vinegar, salt, garlic])","['dairy', 'soybeans', '**gluten']"
+3940,"crust (enriched flour [wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid], water, soybean oil, sugar, yeast, contains 2% or less of: leavening [sodium bicarbonate, sodium aluminum phosphate], salt, corn meal, soy lecithin [processing aid])","['**gluten', 'soybeans']"
+3942,textured wheat gluten,['**gluten']
+4153,"calcium propionate), eggplant, anchovies, sea salt, canola oil / italian olive oil, spice, vinegar, sodium bisulfite, 1/10 of 1% benzoate of soda (as a preservative)","['eggs', 'fish', '**sulphites']"
+4183,"vegan butter (vegetable oil blend, water, salt, sunflower lecithin, lactic acid, annatto extract [color])",['**dairy']
+4336,onion vegetable oil (may contain canola or soybean oil),['**soybeans']
+4450,pecorino cheese,['**dairy']
+4452,wild caught mahi mahi,['**fish']
+4485,"caramel pieces (sugar, butter, rice syrup, soy lecithin, salt)","['**dairy', 'soybeans']"
+4497,"dark chocolate (unsweetened chocolate, erythritol, cocoa butter, stevia, sunflower lecithin)","['**dairy', 'soybeans']"
+4527,"soy), maltodextrin, mono and diglycerides, calcium stearoyl lactylate, spice, artificial color (including fd&c yellow #5 and #6), sodium acid pyrophosphate (preserve freshness), sodium bisulfite (preserve freshness), citric acid (preserve freshness), sodium caseinate, dipotassium phosphate, disodium inosinate, disodium guanylate, mixed tocopherols (preserve freshness) and less than 2.0% silicon dioxide added as an anti-caking agent","['soybeans', '**gluten']"
+4531,"vital wheat gluten (polysorbate 60, soy flour, sodium stearoyl lactylate)","['wheat', 'soybeans', '**gluten']"
+4537,"toasted bread (wheat flour, soy flour, corn flour, vegetable shortening [soybean, cottonseed and/or safflower oil], sugar cane syrup, salt, leavening agents [sodium bicarbonate, ammonium bicarbonate] and soy lecithin)","['wheat', 'soybeans', '**gluten']"
+4541,"marshmallow graham ripple (corn syrup, water, sugar, graham crumb [wheat flour, whole wheat graham flour, sugar, palm and palm kernel oil, molasses, honey, salt, baking soda], modified cornstarch, titanium dioxide, natural and artificial flavors, potassium sorbate [preservative], citric acid)","['wheat', '**gluten']"
+4778,natural flavor (contains barley),['**gluten']
+4968,"seasoning (salt, maltodextrin, garlic powder, yeast extract, onion powder, brown sugar, sugar, natural flavors [including mustard], spice, citric acid, lactic acid)",['**mustard']
+4971,sunflower seed flour,['**tree nuts']
+5117,"strawberry base (strawberries, naturally milled cane sugar, inulin, water, modified food starch, natural flavor, vegetable protein, tricalcium phosphate, purple carrot concentrate and annatto for color, sodium benzoate and potassium sorbate to maintain freshness, sodium citrate, ascorbic acid [vit. c]], sugar, modified food starch, kosher gelatin, live active yogurt cultures [s. thermophilus, l bulgaricus, l lactis, l acidophilus]",['**lactose']
+5267,"cashews (cashews, vegetable oil (may contain one or more of the following: peanut, canola, sunflower, soybean))","['tree nuts', '**peanuts']"
+5269,"vegetable oil (contains one or more of the following: corn, cottonseed, sunflower, soybean, palm)",['**soybeans']
+5271,"(cream, salt, modified food starch, wheat flour, soybean oil, roast flavor (sunflower oil, natural flavor, soy lecithin), salt, shrimp stock (shrimp, salt), garlic in oil(garlic, soybean oil, water, citric acid, acefying agent), nisin preparation and spices","['**soybeans', 'shellfish', 'wheat', 'eggs']"
+5321,"vegetable oil (may contain soybean, palm, safflower, sunflower and/or canola oil)",['**soybeans']
+5332,hydrogenated vegetable oil (rapeseed and/or cottonseed and/or soybean),['**soybeans']
+5345,"freshness preserved with (sodium bisulfite, sodium acid pyrophosphate, citric acid, bha, bht)",['**sulphites']
+5350,"dark chocolate chips(sugar, cocoa liquor, cocoa butter)",['**dairy']
+5351,food starch-modified (corn and/or wheat),['**wheat']
+5352,canola and soy lecithin (emulsifier),['**soybeans']
+5358,live active yogurt cultures including l,['**dairy']
+5361,"confectionery coating (sugar, palm kernel and palm oils, cocoa processed with alkali, soy lecithin, salt, vanillin, whey [milk])","['**dairy', 'soybeans']"
+5362,"liquid margarine (soybean oil and hydrogenated soybean oil, water, salt, contains less than 2% of mono- and diglycerides, soy lecithin, sodium benzoate (preservative), citric acid, natural and artificial flavors, calcium disodium edta added to protect flavor, beta-carotene color, vitamin a palmitate)",['**soybeans']
+5372,"vegetable oil (contains one or more of the following: palm, canola, soybean with tbhq for freshness)",['**soybeans']
+5376,mayonnaise soybean oil,['**soybeans']
+5383,"roasted pumpkin seeds (pumpkin seeds, safflower oil, salt)",['**tree nuts']
+5384,natural flavor soybean lecithin,['**soybeans']
+5387,full cream milk,['**dairy']
+5390,"organic gluten free tamari soy sauce (water, organic soybeans, salt)",['**soybeans']
+5393,monterey jack pepper cheese: pasteurized milk,['**dairy']
+5397,concentrated butter,['**dairy']
+5541,"vegetable base (vegetable puree [onion, carrot, celery, garlic], salt, corn syrup corn starch, yeast extract, corn oil, sugar, tomato powder, natural flavor, wine [contains sulfites])","['celery', '**sulphites']"
+5650,"chicken base (cooked chicken with natural juices, salt, maltodextrin, chicken fat, sugar, dried whey, natural flavoring (dehydrated onion and spice extractives), turmeric)",['**dairy']
+5651,"dark chocolate flavored flakes (sugar, coconut oil, cocoa powder processed with alkali, palm kernel oil, cocoa powder, soy lecithin, salt, vanilla extract)",['**soybeans']
+5653,living yogurt cultures: l,['**dairy']
+5665,pure vegetable soya oil,['**soybeans']
+5670,"partially hydrogenated vegetable oil (soybean, cottonseed, corn and/or canola oils)",['**soybeans']
+5684,vegetable oil (contains one or more of the following soybean and/ or cottonseed),['**soybeans']
+5685,"protein crisps (isolated soy protein, tapioca starch, salt)",['**soybeans']
+5693,"salty caramel ribbon (corn syrup, water, sweetened condensed milk, [condensed milk, sugar], sweetened condensed skim milk [condensed skim milk, sugar], sugar, sea salt, pectin, sodium bicarbonate)",['**dairy']
+5788,peaches and/or apricots (preserved with sulfur dioxide),['**sulphur dioxide']
+5977,"dough conditioners (fumaric acid, sodium metabisulfite and/or mono- and diglycerides)",['**sulphites']
+5979,creamer: corn syrup solids,['**dairy']
+6160,"teriyaki sauce (mirin blend [water, mirin {water, rice, alcohol, salt, enzyme, koji}, sugar, lactic acid], water, sugar, brown sugar, soybeans, salt, organic ketchup [organic tomato concentrate, organic distilled vinegar, organic sugar, salt, organic onion powder, organic spice, natural flavoring], xanthan gum, ginger, garlic, citric acid)","['soybeans', '**gluten']"
+6161,oyster broth,['**fish']
+6167,chocolate cupcake pieces [unbleached unenriched wheat flour,['**gluten']
+6168,rush powder (with wheat flour and baker's yeast),['**gluten']
+6171,"crust (wheat flour, water, yeast, salt, canola oil, malted wheat flour, sugar)",['**gluten']
+6172,"confectioner's glaze (carnauba wax, beeswax, shellac)",['**shellfish']
+6181,"dough conditioners (calcium sulfate, l-cysteine, wheat flour, enzymes, yellow corn meal",['**gluten']
+6187,"graham cracker swirl (graham cracker crumb [wheat flour, whole wheat flour, sugar, palm and palm kernel oil, molasses, honey, salt, baking soda], soybean oil, powdered sugar [sugar, corn starch], coconut oil, mono and diglycerides, soy lecithin, salt)","['**gluten', 'soybeans']"
+6194,"seasoning (nonfat dry milk, whey powder, corn maltodextrin, buttermilk, salt, sugar, wheat flour, onion powder, torula yeast, natural flavor, titanium dioxide, xanthan gum, disodium inosinate and disodium guanylate, spice, jalapeno pepper powder)","['dairy', '**gluten']"
+6198,"sriracha chili sauce (red chili, sugar, salt, garlic, fish extract [anchovy], acetic acid, ascorbic acid)",['**fish']
+6265,"confectionary coating (sugar, palm kernel oil, natural flavor, sunflower lecithin, salt)",['**soybeans']
+6284,cheese sauce mix maltodextrin,"['**wheat', 'dairy']"
+6365,sodium benzoate and sodium metabisulfite (as preservatives),['**sulphites']
+6375,"hydrolyzed vegetable protein (hydrolyzed corn gluten, thiamine hydrochloride and partially hydrogenated soybean oil)",['**gluten']
+6606,sorbitol contains 2% or less of the following: snow crab,['**shellfish']
+6608,tilapia (oreochromis niloticus),['**fish']
+6644,malted barely,['**gluten']
+6866,soluble crab spice,['**fish']
+6881,"smoked salmon (pink salmon, water, brown sugar, salt, brown sugar bourbon, natural wood smoke) and natural flavors",['**fish']
+6924,imitation crab meat [water,['**mollusks']
+6932,natural romano cheese flavor,['**dairy']
+7232,chablis wine (may contain sulfites),['**sulphites']
+7404,"pepperoni (pork, beef. salt, contains less than 2% of: spices, dextrose, lactic acid starter cultures,oleoresin of paprika, sodium ascorbate, flavoring, sodium nitrite, bha, bht, citric acid)",['**dairy']
+7411,"creamer (partially hydrogenated coconut oil, corn syrup solids, maltodextrin, sodium caseinate [a milk derivative], dipotassium phosphate, mono- and diglycerides, silicon dioxide, soy lecithin) cocoa (processed with alkali)","['**dairy', 'soybeans']"
+7630,"bittersweet chocolate (unsweetened chocolate, cocoa butter, sugar, natural vanilla flavor)",['**dairy']
+7740,"sodium metabisulphite]), sour cream (milk","['dairy', '**sulphites']"
+7748,"flavorings (vanillin, milk, chocolate, peanut)","['**peanuts', 'dairy']"
+7826,"dry roasted pumpkin seed kernels (pumpkin seed kernels, sea salt)",['**tree nuts']
+8003,"honey)bulgur wheat, tack blend (maltodextrin","['**gluten', '**wheat']"
+8288,"salt), natural asiago cheese flavor (maltodextrin",['**dairy']
+8300,"dark chocolate (cocoa beans, sugar, cocoa buter, non-gmo soy lecithin and vanilla)","['**dairy', '**soybeans']"
+8305,"hash browns (potatoes, vegetable oil (contains one or more of the following oils: canola, soybean, cottonseed, sunflower, corn), contains 2% or less of dextrose, natural flavor, salt, sodium acid pyrophosphate added to maintain natural color)",['**soybeans']
+8306,soy lecithin (an emulsifier) and monocalcium phosphate,['**soybeans']
+8328,"cream topping (sugar, soybean oil, coconut oil, artificial color, corn starch, soy lecithin, mono- and diglycerides, artificial flavor, salt)",['**soybeans']
+8329,"milk chocolate (cane sugar, whole milk powder, chocolate liquor [processed with alkali], cocoa butter, soy lecithin [emulsifier], vanilla bean extractives) peanut butter (dry roasted peanuts)","['peanuts', 'dairy', '**soybeans']"
+8333,non-gmo soy lecithin,['**soybeans']
+8342,"chocolate chips (semi sweet chocolate coating [sugar, chocolate liquor, cocoa butter, dextrose, soy lecithin, vanilla], sugar, confectioner's glaze)",['**soybeans']
+8475,"pepperoni (pork, beef, salt, contains 2% or less of: spices, dextrose, lactic acid starter culture, oleoresin of paprika, sodium nitrite, bha, bht, citric acid, may also contain dehydrated garlic, flavoring, sodium ascorbate)","['**dairy', '**soybeans']"
+8488,"semisweet chocolate (unsweetened chocolate, cane sugar, cocoa butter, vanilla extract)",['**soybeans']
+8499,"dark chocolate (sugar, unsweetened chocolate, cocoa butter, soy lecithin, vanilla)",['**soybeans']
+8730,non gmo sunflower and/or safflower oil,['**soybeans']
+9033,contains active yogurt cultured including l,['**dairy']
+9040,"non-dairy frozen dessert (bananas, dates, coconut milk (water, coconut milk), cocoa powder (processed with alkali), guar gum, carob gum, salt)",['**dairy']
+9144,"desiccated macaroon coconut (white coconut meat, sodium metabisulfite)",['**sulphites']
+9147,sodium metabisulfite,['**sulphites']
+9148,"seasoning (maltodextrin, hydrolyzed soy protein, greek yogurt powder, disodium inosinate and disodium guanylate)",['**dairy']
+9286,masa flour (ground white corn with a trace of lime),['**gluten']
+9289,"vanilla and crumbs (non-gmo unenriched flour, brown sugar, non-gmo vegan butter [natural oil blend (palm fruit, canola and olive oil), water, annatto extract, lactic acid (non-dairy derived from sugar beets), natural flavor (derived from corn, no msg, no alcohol, no gluten, gmo free), salt, sunflower lecithin-an emulsifier], vanilla, cinnamon)","['**dairy', '**gluten']"
+9329,"vegetable oil (may contain one or more of the following: corn, canola, cottonseed, or soybean oil)",['**soybeans']
+9378,rennet casein,['**dairy']
+9557,coconut (sodium metabisulfite),['**sulphites']
+9709,"flavor), natural flavor, seasoning (hydrolyzed corn gluten",['**gluten']
+9730,organic sunflower seed kernels,['**tree nuts']
+9742,"dark chocolate (organic sugar, chocolate liquor, cocoa butter, cocoa powder [dutch alkalized], sunflower lecithin)",['**dairy']
+9744,"hydrolyzed vegetable protein (corn, wheat)","['wheat', '**gluten']"
+9749,"grain blend (whole triticale flour, whole spelt flour, whole rice flour, whole oat flour, whole rye flour, whole kamut flour, whole barley flour, whole millet flour, milled golden flax seed, quinoa flour)",['**gluten']
+9760,natural flavors {crab,['**fish']
+9770,red wheat berries,['**gluten']
+9775,tilapia fillets,['**fish']
+9915,vegetable oil (may contain canola or soybean oil),['**soybeans']
+9949,natural sharp cheddar flavor,['**dairy']
