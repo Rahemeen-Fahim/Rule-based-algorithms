@@ -29,15 +29,28 @@ df = pd.read_csv("allergies_10k.csv")
 
 print("Original records:", len(df))
 
-# 3. convert the allergen values into lists
+def parse_allergens(value):
+    if isinstance(value, list):
+        return value
+    if pd.isna(value):
+        return []
+    if isinstance(value, str):
+        parsed = ast.literal_eval(value)
+        if isinstance(parsed, list):
+            return parsed
+    raise ValueError("Unexpected allergen format")
 
-df["allergens"] = df["allergens"].apply(ast.literal_eval)
+
+df["allergens"] = df["allergens"].apply(parse_allergens)
 
 
 # 4. separate records with uncertain labels
 
 def has_uncertain_label(labels):
-    return any("**" in label for label in labels)
+    return any(
+        isinstance(label, str) and "**" in label
+        for label in labels
+    )
 
 
 uncertain_mask = df["allergens"].apply(has_uncertain_label)
@@ -425,26 +438,6 @@ for algorithm_name, results in predictions.items():
 
 
 print("\nAll three algorithms have been executed successfully.")
-
-# 15. convert predictions into binary matrices
-
-prediction_matrices = {}
-
-for algorithm_name, results in predictions.items():
-
-    prediction_matrix = pd.DataFrame(
-        0,
-        index=clean_df.index,
-        columns=target_categories,
-        dtype=int
-    )
-
-    for index, labels in results.items():
-        for label in labels:
-            if label in target_categories:
-                prediction_matrix.loc[index, label] = 1
-
-    prediction_matrices[algorithm_name] = prediction_matrix
 
 
 # 16. calculate the performance metrics
